@@ -1,0 +1,19 @@
+{
+  "dataset": "qwedsacf/ivypanda-essays",
+  "split": "train",
+  "train_fraction": 0.9,
+  "seed": 42,
+  "n_training_docs": 115463,
+  "n_holdout_docs": 12830,
+  "holdout_summary": {
+    "n": 12830,
+    "mean_score_samples": -0.4364851853001495,
+    "std_score_samples": 0.05259536142745825,
+    "min_score_samples": -0.7587401254671557,
+    "max_score_samples": -0.3703510601423125,
+    "p05_score_samples": -0.5435207609807448,
+    "p50_score_samples": -0.42154102569515095,
+    "p95_score_samples": -0.3824806080944498
+  },
+  "interpretation": "score_samples: higher = more inlier-like; lower = more anomalous."
+}

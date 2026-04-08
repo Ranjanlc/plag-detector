@@ -1,0 +1,16 @@
+{
+  "model_version": "if_ivypanda_v1",
+  "description": "Isolation Forest baseline trained on 115k genuine IvyPanda essays, FPR locked at 0.2 (p20)",
+  "locked_threshold": -0.4695565935324149,
+  "locked_fpr": 0.2,
+  "locked_tpr": 0.7967277254134804,
+  "model_path": "./models/if_ivypanda.joblib",
+  "evaluation_metrics": {
+    "genuine_holdout_n": 12830,
+    "llm_test_n": 22492,
+    "genuine_mean_score": -0.4364851853001495,
+    "llm_mean_score": -0.5160283876703127
+  },
+  "deployment_instructions": "Use threshold=-0.4695565935324149. Score unknown essays. Flag as AI if score < threshold.",
+  "next_phase": "Vector Database Validation (pgvector + PostgreSQL + pgIVFFlat for semantic similarity)"
+}
